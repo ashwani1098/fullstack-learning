@@ -1,4 +1,4 @@
-// tc39.es official documentation
+// tc39.es official documentation    (ecma)
 // mdn documentation by Mozilla Corporation.
 "use strict"; //treat all js code as new version(it's by default but good to write).
 
