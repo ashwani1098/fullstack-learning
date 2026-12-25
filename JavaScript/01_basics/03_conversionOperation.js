@@ -15,13 +15,6 @@
 // console.log(valueInNumber);//0
 
 
-// let score = null
-// console.log(typeof score);
-// let valueInNumber = Number(score) 
-// console.log(typeof valueInNumber);
-// console.log(valueInNumber);//0
-
-
 // let score = true
 // console.log(typeof score);
 // let valueInNumber = Number(score) 
@@ -48,10 +41,84 @@
 // "hitesh" => true
 
 
-let someNumber=33
-let stringNumber = String (someNumber)
-console.log(stringNumber);
-console.log(typeof stringNumber); // string
+// let someNumber=33
+// let stringNumber = String (someNumber)
+// console.log(stringNumber);
+// console.log(typeof stringNumber); // string
+
+
+
+// *************************Operations***************************
+
+let value=3
+let negValue=-value
+// console.log(neg);//-3
+
+// console.log(2+2);//4
+// console.log(2-2);//0
+// console.log(2*2);//4
+// console.log(2**3);//8
+// console.log(2/3);//0.6666666
+// console.log(2%3);//2
+
+let str1 = "hello"
+let str2 = " Ashwani"
+let str3 =str1 + str2
+// console.log(str3);//hello Ashwani
+
+// console.log("1"+2);//12
+// console.log(1+"2");//12
+// console.log("1"+"2");//12
+
+// console.log("1"+2+2);//122
+
+// console.log(1+2+"2");//32
+
+// console.log( 3 + 4 * 5 % 3)// for exam it is OK but in real life it is not practical. Pull request may not going to be merged because of this complex messy code. Instead we use parenthesis for ease.
+
+// console.log((3+4)*5%3);//OK
+
+
+// console.log(true)//true
+// console.log(+true)//1
+
+// // console.log(true+)//error
+
+// console.log(+"");//0
+//Not preferred
+
+let num1, num2, num3
+
+num1 = num2 = num3 = 2+2 //not preferred
+
+// let gameCounter = 100
+// gameCounter++;
+// console.log(gameCounter);//101
+// ++gameCounter;
+// console.log(gameCounter);//102
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
